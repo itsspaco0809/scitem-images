@@ -1,0 +1,52 @@
+BLItemNo,ElementId,LdrawId,PartName,BLColorId,LDrawColorId,ColorName,ColorCategory,Qty,Weight
+11212,6174917,11212.dat,Plate 3 x 3,11,0,Black,Solid Colors,2,1.25
+11477,6029946,11477.dat,"Slope, Curved 2 x 1 x 2/3 ",5,4,Red,Solid Colors,3,0.31
+21445,6122656,21445.dat,"Plate, Modified 1 x 2 with Wheel Holder ",11,0,Black,Solid Colors,4,0.44
+2420,242021,2420.dat,Plate 2 x 2 Corner,5,4,Red,Solid Colors,1,0.54
+24246,6250597,24246.dat,"Tile, Round  1 x 1 Half Circle Extended ",86,71,Light Bluish Gray,Solid Colors,2,0.1
+25269,6514470,25269.dat,"Tile, Round  1 x 1 Quarter ",17,36,Trans-Red,Transparent Colors,2,
+25269,6514469,25269.dat,"Tile, Round  1 x 1 Quarter ",12,47,Trans-Clear,Transparent Colors,2,
+26603,6171894,26603.dat,Tile 2 x 3,86,71,Light Bluish Gray,Solid Colors,1,0.68
+29119,6177507,29119.dat,Wedge 2 x 1 x 2/3 Right,5,4,Red,Solid Colors,1,0.23
+29120,6177505,29120.dat,Wedge 2 x 1 x 2/3 Left,5,4,Red,Solid Colors,1,0.23
+3004,300421,3004.dat,Brick 1 x 2,5,4,Red,Solid Colors,2,0.8
+3005,300526,3005.dat,Brick 1 x 1,11,0,Black,Solid Colors,2,0.44
+3005,300521,3005.dat,Brick 1 x 1,5,4,Red,Solid Colors,2,0.44
+3020,302021,3020.dat,Plate 2 x 4,5,4,Red,Solid Colors,2,1.2
+3021,302121,3021.dat,Plate 2 x 3,5,4,Red,Solid Colors,2,0.93
+3021,302126,3021.dat,Plate 2 x 3,11,0,Black,Solid Colors,13,0.93
+3022,302221,3022.dat,Plate 2 x 2,5,4,Red,Solid Colors,3,0.64
+3023,302321,3023b.dat,Plate 1 x 2,5,4,Red,Solid Colors,1,0.36
+3023,302326,3023b.dat,Plate 1 x 2,11,0,Black,Solid Colors,3,0.36
+3024,4211399,3024.dat,Plate 1 x 1,86,71,Light Bluish Gray,Solid Colors,1,0.2
+3024,6184484,3024.dat,Plate 1 x 1,105,212,Bright Light Blue,Solid Colors,1,0.2
+3024,6073040,3024.dat,Plate 1 x 1,110,191,Bright Light Orange,Solid Colors,1,0.2
+3024,302426,3024.dat,Plate 1 x 1,11,0,Black,Solid Colors,4,0.2
+3024,302421,3024.dat,Plate 1 x 1,5,4,Red,Solid Colors,10,0.2
+3024,302401,3024.dat,Plate 1 x 1,1,15,White,Solid Colors,3,0.2
+3069,306921,3069b.dat,Tile 1 x 2,5,4,Red,Solid Colors,2,0.26
+3069,306901,3069b.dat,Tile 1 x 2,1,15,White,Solid Colors,1,0.26
+3069,4211414,3069b.dat,Tile 1 x 2,86,71,Light Bluish Gray,Solid Colors,1,0.26
+3386,6424674,3386.dat,"Brick, Round 1 x 1 x 2/3 Half Circle Extended with Stud on Side ",11,0,Black,Solid Colors,3,
+3622,4211428,3622.dat,Brick 1 x 3,86,71,Light Bluish Gray,Solid Colors,1,1.24
+3623,362326,3623.dat,Plate 1 x 3,11,0,Black,Solid Colors,3,0.53
+3710,371026,3710.dat,Plate 1 x 4,11,0,Black,Solid Colors,4,0.71
+5091,6510127,5091.dat,"Tile, Modified 1 x 2 Wedge Left ",5,4,Red,Solid Colors,1,
+5092,6510141,5092.dat,"Tile, Modified 1 x 2 Wedge Right ",5,4,Red,Solid Colors,1,
+50945,4246901,50951.dat,Tire 14mm D. x 6mm Solid Smooth,11,0,Black,Solid Colors,4,0.42
+5404,6493586,5404.dat,Slope 18 2 x 1 x 2/3,86,71,Light Bluish Gray,Solid Colors,2,
+5404,6513918,5404.dat,Slope 18 2 x 1 x 2/3,11,0,Black,Solid Colors,1,
+4073,4211525,6141.dat,"Plate, Round 1 x 1 ",86,71,Light Bluish Gray,Solid Colors,4,0.12
+4073,4569058,6141.dat,"Plate, Round 1 x 1 ",6,2,Green,Solid Colors,2,0.12
+4073,614126,6141.dat,"Plate, Round 1 x 1 ",11,0,Black,Solid Colors,2,0.12
+63864,4533742,63864.dat,Tile 1 x 3,5,4,Red,Solid Colors,4,0.39
+63864,4558169,63864.dat,Tile 1 x 3,86,71,Light Bluish Gray,Solid Colors,2,0.39
+77850,6446028,77850.dat,"Plate, Round 1 x 3 with Open Studs ",86,71,Light Bluish Gray,Solid Colors,1,
+78329,6350415,78329.dat,Plate 1 x 5,11,0,Black,Solid Colors,3,
+86996,6388352,86996.dat,"Brick, Modified 1 x 1 x 2/3 with Open Stud ",11,0,Black,Solid Colors,2,
+92946,6069000,92946.dat,Slope 45 2 x 1 with 2/3 Cutout,11,0,Black,Solid Colors,3,0.42
+93593,4621178,93593.dat,Wheel 11mm D. x 6mm with 8 Spokes,86,71,Light Bluish Gray,Solid Colors,4,0.33
+,,,,,,,,,
+Total qty,Total Weight,,,,,,,,
+120,48.41 +a
+,,,,,,,,
